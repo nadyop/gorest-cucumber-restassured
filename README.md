@@ -1,6 +1,6 @@
 # GoRest API Test Automation
 
-[GoRest API](https://gorest.co.in) using Cucumber BDD framework with Java and REST Assured.
+[GoRest API](https://gorest.co.in) using Cucumber BDD framework with Java and REST Assured
 
 ## Prerequisites
 
@@ -36,6 +36,11 @@ mvn test
 # Run specific test
 mvn test -Dtest=CucumberRun
 ```
+
+```
+Directly run from CucumberRun.java class
+```
+
 
 ## Test Reports
 
